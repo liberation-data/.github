@@ -3,7 +3,7 @@
 <p align="center"><b>Open source for data and AI, under a shared name.</b><br>
 Started by <a href="https://github.com/jasperblues">Jasper Blues</a>, published as Liberation Data so everyone who contributes has an equal stake in it.</p>
 
-<p align="center"><a href="https://liberation-data.com">liberation-data.com</a> · <a href="https://github.com/orgs/liberation-data/discussions">Discussions</a></p>
+<p align="center"><a href="https://liberation-data.com">liberation-data.com</a> · <a href="https://github.com/liberation-data/.github/discussions">Discussions</a></p>
 
 ## The elements
 
@@ -18,4 +18,4 @@ Four elements of [Embabel Worlds](https://worlds.embabel.com), each useful on it
 
 ## Join in
 
-**Use it, and say so** in [Discussions](https://github.com/orgs/liberation-data/discussions) · **open an issue** for a bug or a rough edge · **send a pull request**: small is welcome, and you'll get a real review from a person.
+**Use it, and say so** in [Discussions](https://github.com/liberation-data/.github/discussions) · **open an issue** for a bug or a rough edge · **send a pull request**: small is welcome, and you'll get a real review from a person.
