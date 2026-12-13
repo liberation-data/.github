@@ -11,10 +11,10 @@ Four elements of [Embabel Worlds](https://worlds.embabel.com), each useful on it
 
 | | Project | | Repos |
 |---|---|---|---|
-| 🔥 Fire | [**Fornax4j**](https://fornax4j.org) | Open models as plain Java calls, on your GPU, inside your JVM | [![fornax](https://img.shields.io/github/stars/liberation-data/fornax?style=social&label=fornax)](https://github.com/liberation-data/fornax) [![fornax-studio](https://img.shields.io/github/stars/liberation-data/fornax-studio?style=social&label=studio)](https://github.com/liberation-data/fornax-studio) |
+| 🔥 Fire | [**Fornax4j**](https://fornax4j.org) | Open models as plain Java calls, on your GPU, inside your JVM | [![fornax](https://img.shields.io/github/stars/liberation-data/fornax4j?style=social&label=fornax4j)](https://github.com/liberation-data/fornax4j) [![fornax-studio](https://img.shields.io/github/stars/liberation-data/fornax-studio?style=social&label=studio)](https://github.com/liberation-data/fornax-studio) |
 | 🌊 Water | [**Drivine**](https://drivine.org) | Graph database client for TypeScript, Python and the JVM | [![drivine](https://img.shields.io/github/stars/liberation-data/drivine?style=social&label=drivine)](https://github.com/liberation-data/drivine) [![drivine4j](https://img.shields.io/github/stars/liberation-data/drivine4j?style=social&label=drivine4j)](https://github.com/liberation-data/drivine4j) [![drivine-python](https://img.shields.io/github/stars/liberation-data/drivine-python?style=social&label=python)](https://github.com/liberation-data/drivine-python) |
 | 🌬️ Air | [**Desk**](https://liberation-data.com/desk/) | A desktop for the web, for React | [![desk](https://img.shields.io/github/stars/liberation-data/desk?style=social&label=desk)](https://github.com/liberation-data/desk) |
-| ⛰️ Earth | Coming soon | | |
+| ⛰️ Earth | [**Mauna**](https://liberation-data.com/mauna/) | Realtime voice on your own hardware: speech to text and text to speech, served by open models through Fornax4j | [![mauna](https://img.shields.io/github/stars/liberation-data/mauna?style=social&label=mauna)](https://github.com/liberation-data/mauna) |
 
 ## Join in
 
